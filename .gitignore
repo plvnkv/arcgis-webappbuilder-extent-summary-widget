@@ -1,0 +1,15 @@
+# Ignore everything in the root directory
+*
+
+# Except the .gitignore file and the root directory itself
+!.gitignore
+
+# Include the .md files in the root directory
+!*.md
+
+# Include the widget directory and its contents
+!/client/
+!/client/stemapp/
+!/client/stemapp/widgets/
+!/client/stemapp/widgets/XenonExtentSummary/
+!/client/stemapp/widgets/XenonExtentSummary/**

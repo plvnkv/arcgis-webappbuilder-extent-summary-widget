@@ -1,0 +1,4 @@
+{
+  "maxFeaturesPerLayer": 1000,
+  "filenamePrefix": "extent-summary"
+}

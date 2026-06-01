@@ -1,0 +1,68 @@
+.jimu-widget-xenon-extent-summary {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.jimu-widget-xenon-extent-summary .xenon-widget-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.jimu-widget-xenon-extent-summary .xenon-widget-description {
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.jimu-widget-xenon-extent-summary .xenon-section-title {
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+.jimu-widget-xenon-extent-summary .xenon-layer-list {
+  max-height: 260px;
+  overflow: auto;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  padding: 8px;
+  background: #fff;
+}
+
+.jimu-widget-xenon-extent-summary .xenon-layer-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.jimu-widget-xenon-extent-summary .xenon-layer-row:last-child {
+  margin-bottom: 0;
+}
+
+.jimu-widget-xenon-extent-summary .xenon-layer-name {
+  word-break: break-word;
+}
+
+.jimu-widget-xenon-extent-summary .xenon-actions {
+  margin-top: 12px;
+}
+
+.jimu-widget-xenon-extent-summary .xenon-export-btn[disabled] {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.jimu-widget-xenon-extent-summary .xenon-status {
+  margin-top: 10px;
+  color: #2a2a2a;
+}
+
+.jimu-widget-xenon-extent-summary .xenon-status.is-error {
+  color: #b12121;
+}
+
+.jimu-widget-xenon-extent-summary .xenon-empty {
+  color: #666;
+  font-style: italic;
+}
